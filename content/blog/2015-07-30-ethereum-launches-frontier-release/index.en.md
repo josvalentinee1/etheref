@@ -1,5 +1,5 @@
 ---
-title: Ethereum Launches
+title: Ethereum Launches - Frontier Release
 date: 2015-07-30
 author: Stephan Tual
 ---
