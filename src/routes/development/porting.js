@@ -8,7 +8,7 @@ import LinkGroup from '~components/linkGroup';
 const Porting = ({ pageContext: { i18n } }) => {
   return (
     <SubPageLayout i18n={i18n}>
-      <LinkGroup items={i18n.yaml.tools} />
+      <LinkGroup header={html(i18n.portingIntro)} items={i18n.yaml.tools} />
     </SubPageLayout>
   );
 };
